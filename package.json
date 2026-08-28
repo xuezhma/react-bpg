@@ -30,6 +30,7 @@
     "np": "^2.13.2"
   },
   "dependencies": {
+    "prop-types": "^15.5.10",
     "bpg-decoder": "0.0.7"
   }
 }
