@@ -1,3 +1,5 @@
+
+
 # ReactBPG
 This is a React Wrapper class for decoding and drawing BPG images on your web.
 
@@ -39,5 +41,5 @@ class YourCoolAwesomeClass extends React.Component {
 }
 ```
 
-## Eample:
+## Example:
 https://github.com/xuezhma/react-bpg/tree/master/example
